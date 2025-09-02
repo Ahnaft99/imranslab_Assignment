@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/1185818338_3595584827_223132457.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_1839128356_3950926747.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_2109262411_1892224982.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_1839128356_1188467351.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_3171363994_612046424.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_2015106682_2926552381.mp4'
+file 'file:D:/Imranslab intership/assignment 1/media/videos/intro_video/480p15/partial_movie_files/MainIntroduction/624642324_1374031760_3172765634.mp4'
